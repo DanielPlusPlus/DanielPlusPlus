@@ -4,6 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/github/followers/DanielPlusPlus?label=Follow&style=social" alt="GitHub Followers"/>
   <img src="https://komarev.com/ghpvc/?username=DanielPlusPlus&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
+  <img src="https://polish-open-source.pl/badges/users/github/DanielPlusPlus.svg" alt="Polish Open Source"/>
 </p>
 
 ---
